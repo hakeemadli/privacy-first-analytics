@@ -154,6 +154,14 @@ Keep a one-page incident playbook *before* launch: who detects, who decides “b
 - Look specifically for: server-side auto-attachment re-adding discarded fields; identifiers joining datasets that were meant to stay separate; defaults that were never reviewed (autocapture, recordings, enrichment, indefinite retention); data collected before any notice existed.
 - Deliver findings as: what is collected (with evidence), which purpose each flow serves, the smallest fix per flow, and what historical data should be deleted or excluded from further use.
 
+## Documentation pack (evidence, dated)
+
+Written-down beats well-intentioned. If this skill's repo ships a `templates/` folder, copy the templates a project needs into that project's docs and fill them in — do not improvise the evidence from scratch:
+
+- **Public:** privacy notice, terms of service (link from footer/signup, version + effective date).
+- **Internal evidence (private, version-controlled, no secrets or real personal data in examples):** data inventory, processor register, retention/deletion + rights SOP, security baseline, DPO assessment memo (including the recorded reasons if *no* DPO is required), impact assessment for high-risk activities, consent/preference evidence log, incident/breach playbook, and licence/asset inventory.
+- Review the pack on triggers (new data, new vendor/purpose, scale milestones) rather than only by calendar; record tests (opt-out, deletion, restore) with dates and results.
+
 ## Deliverable format
 
 1. App-type spec from Step 0 (assumptions flagged).

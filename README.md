@@ -50,10 +50,25 @@ ln -s "$PWD" ~/.config/opencode/skills/privacy-first-analytics
 ## Layout
 
 ```
-SKILL.md    # the whole workflow: principles, identification levels, platform capability checklist
-README.md   # this file
-LICENSE     # MIT
+SKILL.md                  # the whole workflow: principles, identification levels, platform capability checklist
+templates/                # fill-in documentation pack — copy into each project
+  README.md               #   public vs internal handling + rules of use
+  01-privacy-notice.md    #   public notice template (versioned, per-purpose table)
+  02-terms-of-service.md  #   public terms template (headings + drafting prompts)
+  03-data-inventory.md    #   internal master map of every data flow
+  04-processor-register.md
+  05-retention-deletion-and-rights-sop.md
+  06-security-baseline.md
+  07-dpo-assessment.md    #   trigger checklist + recorded decision (incl. “not required, because…”)
+  08-impact-assessment-lite.md
+  09-consent-and-preference-evidence.md
+  10-incident-breach-playbook.md
+  11-licence-and-asset-inventory.md
+README.md                 # this file
+LICENSE                   # MIT
 ```
+
+**Using the templates:** copy the ones a project needs into that project's docs, replace every `[bracket]`, and delete guidance notes before publishing. Public templates (01–02) are published and linked from the app/website; the rest stay private evidence — versioned and dated so timestamps prove the history. Review on triggers (new data, new vendor, scale milestones), not just by calendar.
 
 ## Scope & limits
 
